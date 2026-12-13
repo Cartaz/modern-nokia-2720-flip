@@ -1,0 +1,1055 @@
+=== /sys/kernel/debug/gpio ===
+GPIOs 583-614, platform/qcom,smp2pgpio-ssr-smp2p-1-out.17, master-kernel:
+
+GPIOs 615-646, platform/qcom,smp2pgpio-ssr-smp2p-1-in.16, slave-kernel:
+
+GPIOs 647-678, platform/qcom,smp2pgpio-ssr-smp2p-4-out.15, master-kernel:
+
+GPIOs 679-710, platform/qcom,smp2pgpio-ssr-smp2p-4-in.14, slave-kernel:
+
+GPIOs 711-742, platform/qcom,smp2pgpio-smp2p-4-out.12, smp2p:
+
+GPIOs 743-774, platform/qcom,smp2pgpio-smp2p-4-in.10, smp2p:
+
+GPIOs 775-806, platform/qcom,smp2pgpio-smp2p-1-out.8, smp2p:
+
+GPIOs 807-838, platform/qcom,smp2pgpio-smp2p-1-in.6, smp2p:
+
+GPIOs 839-870, platform/qcom,smp2pgpio-smp2p-7-out.4, smp2p:
+
+GPIOs 871-902, platform/qcom,smp2pgpio-smp2p-7-in.2, smp2p:
+
+GPIOs 903-906, spmi/qpnp-pin-3, pm8909-gpio:
+
+GPIOs 907-910, spmi/qpnp-pin-2, pm8909-mpp:
+
+GPIOs 911-1023, platform/1000000.pinctrl, msm_tlmm_gpio:
+ gpio-912 (matrix_kbd_col      ) out lo
+ gpio-917 (matrix_kbd_col      ) out lo
+ gpio-918 (matrix_kbd_col      ) out lo
+ gpio-924 (panel_switch_gpio   ) out lo
+ gpio-932 (panel_te_gpio       ) in  lo
+ gpio-935 (panel_te_gpio       ) in  lo
+ gpio-947 (hall_sensor1_gpio   ) in  hi
+ gpio-963 (matrix_kbd_col      ) out lo
+ gpio-967 (matrix_kbd_col      ) out lo
+ gpio-1001 (volume_up           ) in  hi
+ gpio-1005 (matrix_kbd_row      ) in  hi
+ gpio-1006 (matrix_kbd_row      ) in  hi
+ gpio-1007 (matrix_kbd_row      ) in  hi
+ gpio-1008 (matrix_kbd_row      ) in  hi
+ gpio-1009 (end_key             ) in  hi
+ gpio-1010 (matrix_kbd_col      ) out lo
+=== /sys/kernel/debug/regulator/regulator_summary ===
+/system/bin/sh: cat: /sys/kernel/debug/regulator/regulator_summary: No such file or directory
+=== /sys/kernel/debug/pinctrl ===
+drwxr-xr-x root     root              1970-01-01 02:00 1000000.pinctrl
+-r--r--r-- root     root            0 1970-01-01 02:00 pinctrl-devices
+-r--r--r-- root     root            0 1970-01-01 02:00 pinctrl-handles
+-r--r--r-- root     root            0 1970-01-01 02:00 pinctrl-maps
+=== /sys/kernel/debug/ (all) ===
+78b9000.spi
+78ba000.spi
+afe_loopback
+afe_loopback_gain
+asoc
+audio_in_latency_measurement_node
+audio_out_latency_measurement_node
+bam_dmux
+bdi
+binder
+bluetooth
+ccid_bridge
+clk
+cpr-regulator
+devfreq_spdm_cpu.28
+diag
+dma_buf
+extfrag
+gpio
+hid
+ieee80211
+ion
+ipc_logging
+kgsl
+kprobes
+lpm_stats
+mdp
+memblock
+mmc0
+mmc1
+msm-bus-dbg
+msm-perf-patches
+msm_ipc_router
+msm_isp0
+msm_otg
+msm_vidc
+nohlt
+pc_debug_counter
+perf_debug_tp
+pinctrl
+pwm
+qcedev
+qcrypto
+qpnp-power-on-1
+qpnp_lbc
+qpnp_vmbms
+regmap
+regulator
+rmt_storage
+rpm_log
+rpm_master_stats
+rpm_rbcpr
+rpm_send_msg
+rpm_stats
+sched_features
+show_mem_notifier
+shrinker
+smd
+smem
+smem_log
+smp2p
+smsm
+spmi
+sps
+suspend_stats
+sync
+tracing
+tzdbg
+usb
+usb_diag
+usb_gsmd
+usb_rmnet
+usb_rmnet_ctrl_smd
+wakeup_sources
+wlan_wcnss
+
+=== memblock/memory ===
+   0: 0x80000000..0x849fffff
+   1: 0x84b00000..0x87bfffff
+   2: 0x8da00000..0x9fffffff
+=== memblock/reserved ===
+   0: 0x80004000..0x80007fff
+   1: 0x800081c0..0x80e59647
+   2: 0x81e00000..0x81e27375
+   3: 0x82000000..0x820f2844
+   4: 0x8f800000..0x8fffffff
+   5: 0x9f3e6000..0x9f3fefff
+   6: 0x9f3ffe98..0x9fffffff
+=== pinctrl/pinctrl-handles ===
+Requested pin control handlers their pinmux maps:
+device: 78b6000.i2c current state: none
+  state: i2c_active
+    type: CONFIGS_GROUP controller msm-pinctrl group pmx_i2c_2 (86) 00000000 00020009
+    type: MUX_GROUP controller msm-pinctrl group: pmx_i2c_2 (86) function: pmx_i2c_2-func (72)
+  state: i2c_sleep
+    type: CONFIGS_GROUP controller msm-pinctrl group pmx_i2c_2 (86) 00000000 00020009
+    type: MUX_GROUP controller msm-pinctrl group: pmx_i2c_2 (86) function: pmx_i2c_2-func (72)
+device: 78b8000.i2c current state: none
+  state: i2c_active
+    type: CONFIGS_GROUP controller msm-pinctrl group pmx_i2c_4 (82) 00000000 00020009
+    type: MUX_GROUP controller msm-pinctrl group: pmx_i2c_4 (82) function: pmx_i2c_4-func (68)
+  state: i2c_sleep
+    type: CONFIGS_GROUP controller msm-pinctrl group pmx_i2c_4 (82) 00000000 00020009
+    type: MUX_GROUP controller msm-pinctrl group: pmx_i2c_4 (82) function: pmx_i2c_4-func (68)
+device: 78b7000.i2c current state: i2c_sleep
+  state: i2c_active
+    type: CONFIGS_GROUP controller msm-pinctrl group pmx_i2c_3 (84) 00000000 00020009
+    type: MUX_GROUP controller msm-pinctrl group: pmx_i2c_3 (84) function: pmx_i2c_3-func (70)
+  state: i2c_sleep
+    type: CONFIGS_GROUP controller msm-pinctrl group pmx_i2c_3 (84) 00010004 00020009
+    type: MUX_GROUP controller msm-pinctrl group: pmx_i2c_3 (84) function: pmx_i2c_3-func (70)
+device: 78b5000.i2c current state: none
+  state: i2c_active
+    type: CONFIGS_GROUP controller msm-pinctrl group pmx_i2c_1 (85) 00000000 00020009
+    type: MUX_GROUP controller msm-pinctrl group: pmx_i2c_1 (85) function: pmx_i2c_1-func (71)
+  state: i2c_sleep
+    type: CONFIGS_GROUP controller msm-pinctrl group pmx_i2c_1 (85) 00010004 00020009
+    type: MUX_GROUP controller msm-pinctrl group: pmx_i2c_1 (85) function: pmx_i2c_1-func (71)
+device: qcom,mdss_spi.30 current state: mdss_sleep
+  state: mdss_default
+    type: CONFIGS_GROUP controller msm-pinctrl group mdss-te-pin (79) 00010004 00020009 0000000d
+    type: MUX_GROUP controller msm-pinctrl group: mdss-te-pin (79) function: mdss-te-pin-func (65)
+  state: mdss_sleep
+    type: CONFIGS_GROUP controller msm-pinctrl group mdss-te-pin (79) 00010004 00020009 0000000d
+    type: MUX_GROUP controller msm-pinctrl group: mdss-te-pin (79) function: mdss-te-pin-func (65)
+device: qcom,mdss_spi_ext.31 current state: none
+  state: mdss_default
+    type: CONFIGS_GROUP controller msm-pinctrl group mdss-ext-te-pin (80) 00010004 00020009 0000000d
+    type: MUX_GROUP controller msm-pinctrl group: mdss-ext-te-pin (80) function: mdss-ext-te-pin-func (66)
+    type: CONFIGS_GROUP controller msm-pinctrl group mdss-ext-rst-pin (81) 00010003 00020009
+    type: MUX_GROUP controller msm-pinctrl group: mdss-ext-rst-pin (81) function: mdss-ext-rst-pin-func (67)
+  state: mdss_sleep
+    type: CONFIGS_GROUP controller msm-pinctrl group mdss-ext-te-pin (80) 00010004 00020009 0000000d
+    type: MUX_GROUP controller msm-pinctrl group: mdss-ext-te-pin (80) function: mdss-ext-te-pin-func (66)
+    type: CONFIGS_GROUP controller msm-pinctrl group mdss-ext-rst-pin (81) 00010003 00020009
+    type: MUX_GROUP controller msm-pinctrl group: mdss-ext-rst-pin (81) function: mdss-ext-rst-pin-func (67)
+device: 78ba000.spi current state: spi_sleep
+  state: spi_default
+    type: CONFIGS_GROUP controller msm-pinctrl group spi0-active (67) 00000000 000c0009
+    type: MUX_GROUP controller msm-pinctrl group: spi0-active (67) function: spi0-active-func (53)
+    type: CONFIGS_GROUP controller msm-pinctrl group spi0-cs0-active (69) 00000000 00020009
+    type: MUX_GROUP controller msm-pinctrl group: spi0-cs0-active (69) function: spi0-cs0-active-func (55)
+  state: spi_sleep
+    type: CONFIGS_GROUP controller msm-pinctrl group spi0-suspend (68) 00010004 00020009
+    type: MUX_GROUP controller msm-pinctrl group: spi0-suspend (68) function: spi0-suspend-func (54)
+    type: CONFIGS_GROUP controller msm-pinctrl group spi0-cs0-suspend (70) 00000000 00020009
+    type: MUX_GROUP controller msm-pinctrl group: spi0-cs0-suspend (70) function: spi0-cs0-suspend-func (56)
+device: 78b9000.spi current state: spi_sleep
+  state: spi_default
+    type: CONFIGS_GROUP controller msm-pinctrl group spi5-active (73) 00010003 00080009
+    type: MUX_GROUP controller msm-pinctrl group: spi5-active (73) function: spi5-active-func (59)
+    type: CONFIGS_GROUP controller msm-pinctrl group spi5-cs0-active (77) 00010003 00080009 00010011
+    type: MUX_GROUP controller msm-pinctrl group: spi5-cs0-active (77) function: spi5-cs0-active-func (63)
+    type: CONFIGS_GROUP controller msm-pinctrl group spi5-miso-active (74) 00000000 00080009
+    type: MUX_GROUP controller msm-pinctrl group: spi5-miso-active (74) function: spi5-miso-active-func (60)
+  state: spi_sleep
+    type: CONFIGS_GROUP controller msm-pinctrl group spi5-suspend (76) 00000000 00020009
+    type: MUX_GROUP controller msm-pinctrl group: spi5-suspend (76) function: spi5-suspend-func (62)
+    type: CONFIGS_GROUP controller msm-pinctrl group spi5-cs0-suspend (78) 00010003 00020009 00010011
+    type: MUX_GROUP controller msm-pinctrl group: spi5-cs0-suspend (78) function: spi5-cs0-suspend-func (64)
+    type: CONFIGS_GROUP controller msm-pinctrl group spi5-miso-suspend (75) 00000000 00020009
+    type: MUX_GROUP controller msm-pinctrl group: spi5-miso-suspend (75) function: spi5-miso-suspend-func (61)
+device: msm_hsusb current state: none
+device: matrix_keypad.70 current state: default
+  state: default
+    type: CONFIGS_GROUP controller msm-pinctrl group matrix_keypad_row_default (107) 00010003 00020009
+    type: MUX_GROUP controller msm-pinctrl group: matrix_keypad_row_default (107) function: matrix_keypad_row_default-func (91)
+    type: CONFIGS_GROUP controller msm-pinctrl group matrix_keypad_col_default (108) 00000000 00020009 00000011
+    type: MUX_GROUP controller msm-pinctrl group: matrix_keypad_col_default (108) function: matrix_keypad_col_default-func (92)
+device: 7824900.sdhci current state: active
+  state: active
+    type: CONFIGS_GROUP controller msm-pinctrl group sdc1-clk (61) 00000000 00100009
+    type: CONFIGS_GROUP controller msm-pinctrl group sdc1-cmd (62) 00010003 000a0009
+    type: CONFIGS_GROUP controller msm-pinctrl group sdc1-data (63) 00010003 000a0009
+  state: sleep
+    type: CONFIGS_GROUP controller msm-pinctrl group sdc1-clk (61) 00000000 00020009
+    type: CONFIGS_GROUP controller msm-pinctrl group sdc1-cmd (62) 00010003 00020009
+    type: CONFIGS_GROUP controller msm-pinctrl group sdc1-data (63) 00010003 00020009
+device: 7864900.sdhci current state: sleep
+  state: active
+    type: CONFIGS_GROUP controller msm-pinctrl group sdc2-clk (64) 00000000 00100009
+    type: CONFIGS_GROUP controller msm-pinctrl group sdc2-cmd (65) 00010003 000a0009
+    type: CONFIGS_GROUP controller msm-pinctrl group sdc2-data (66) 00010003 000a0009
+  state: sleep
+    type: CONFIGS_GROUP controller msm-pinctrl group sdc2-clk (64) 00000000 00020009
+    type: CONFIGS_GROUP controller msm-pinctrl group sdc2-cmd (65) 00010003 00020009
+    type: CONFIGS_GROUP controller msm-pinctrl group sdc2-data (66) 00010003 00020009
+device: gpio_keys.71 current state: tlmm_gpio_key_active
+  state: tlmm_gpio_key_active
+    type: CONFIGS_GROUP controller msm-pinctrl group tlmm_gpio_key (91) 00010003 00020009
+    type: MUX_GROUP controller msm-pinctrl group: tlmm_gpio_key (91) function: tlmm_gpio_key-func (77)
+  state: tlmm_gpio_key_suspend
+    type: CONFIGS_GROUP controller msm-pinctrl group tlmm_gpio_key (91) 00010003 00020009
+    type: MUX_GROUP controller msm-pinctrl group: tlmm_gpio_key (91) function: tlmm_gpio_key-func (77)
+device: flashlight.68 current state: flash_default
+  state: flash_default
+    type: CONFIGS_GROUP controller msm-pinctrl group SY7807_pins (106) 00000000 00020009
+    type: MUX_GROUP controller msm-pinctrl group: SY7807_pins (106) function: SY7807_pins-func (90)
+device: sound.72 current state: cdc_lines_sus
+  state: cdc_lines_act
+    type: CONFIGS_GROUP controller msm-pinctrl group cdc-pdm-lines (10) 00080009
+    type: MUX_GROUP controller msm-pinctrl group: cdc-pdm-lines (10) function: cdc-pdm-lines-func (8)
+  state: cdc_lines_sus
+    type: CONFIGS_GROUP controller msm-pinctrl group cdc-pdm-lines (10) 00010004 00020009
+    type: MUX_GROUP controller msm-pinctrl group: cdc-pdm-lines (10) function: cdc-pdm-lines-func (8)
+device: a000000.qcom,wcnss-wlan current state: wcnss_default
+  state: wcnss_default
+    type: CONFIGS_GROUP controller msm-pinctrl group wcnss_5wire_pins (89) 00010003 00060009
+    type: MUX_GROUP controller msm-pinctrl group: wcnss_5wire_pins (89) function: wcnss_5wire_pins-func (75)
+  state: wcnss_sleep
+    type: CONFIGS_GROUP controller msm-pinctrl group wcnss_5wire_pins (89) 00010004 00020009
+    type: MUX_GROUP controller msm-pinctrl group: wcnss_5wire_pins (89) function: wcnss_5wire_pins-func (75)
+  state: wcnss_gpio_default
+    type: CONFIGS_GROUP controller msm-pinctrl group wcnss_5gpio_pins (90) 00010003 00060009
+    type: MUX_GROUP controller msm-pinctrl group: wcnss_5gpio_pins (90) function: wcnss_5gpio_pins-func (76)
+=== pinctrl/pinctrl-maps ===
+Pinctrl maps:
+device 78b6000.i2c
+state i2c_active
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group pmx_i2c_2
+config 00000000
+config 00020009
+
+device 78b6000.i2c
+state i2c_active
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group pmx_i2c_2
+function pmx_i2c_2-func
+
+device 78b6000.i2c
+state i2c_sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group pmx_i2c_2
+config 00000000
+config 00020009
+
+device 78b6000.i2c
+state i2c_sleep
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group pmx_i2c_2
+function pmx_i2c_2-func
+
+device 78b8000.i2c
+state i2c_active
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group pmx_i2c_4
+config 00000000
+config 00020009
+
+device 78b8000.i2c
+state i2c_active
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group pmx_i2c_4
+function pmx_i2c_4-func
+
+device 78b8000.i2c
+state i2c_sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group pmx_i2c_4
+config 00000000
+config 00020009
+
+device 78b8000.i2c
+state i2c_sleep
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group pmx_i2c_4
+function pmx_i2c_4-func
+
+device 78b7000.i2c
+state i2c_active
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group pmx_i2c_3
+config 00000000
+config 00020009
+
+device 78b7000.i2c
+state i2c_active
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group pmx_i2c_3
+function pmx_i2c_3-func
+
+device 78b7000.i2c
+state i2c_sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group pmx_i2c_3
+config 00010004
+config 00020009
+
+device 78b7000.i2c
+state i2c_sleep
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group pmx_i2c_3
+function pmx_i2c_3-func
+
+device 78b5000.i2c
+state i2c_active
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group pmx_i2c_1
+config 00000000
+config 00020009
+
+device 78b5000.i2c
+state i2c_active
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group pmx_i2c_1
+function pmx_i2c_1-func
+
+device 78b5000.i2c
+state i2c_sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group pmx_i2c_1
+config 00010004
+config 00020009
+
+device 78b5000.i2c
+state i2c_sleep
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group pmx_i2c_1
+function pmx_i2c_1-func
+
+device qcom,mdss_spi.30
+state mdss_default
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group mdss-te-pin
+config 00010004
+config 00020009
+config 0000000d
+
+device qcom,mdss_spi.30
+state mdss_default
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group mdss-te-pin
+function mdss-te-pin-func
+
+device qcom,mdss_spi.30
+state mdss_sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group mdss-te-pin
+config 00010004
+config 00020009
+config 0000000d
+
+device qcom,mdss_spi.30
+state mdss_sleep
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group mdss-te-pin
+function mdss-te-pin-func
+
+device qcom,mdss_spi_ext.31
+state mdss_default
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group mdss-ext-te-pin
+config 00010004
+config 00020009
+config 0000000d
+
+device qcom,mdss_spi_ext.31
+state mdss_default
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group mdss-ext-te-pin
+function mdss-ext-te-pin-func
+
+device qcom,mdss_spi_ext.31
+state mdss_default
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group mdss-ext-rst-pin
+config 00010003
+config 00020009
+
+device qcom,mdss_spi_ext.31
+state mdss_default
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group mdss-ext-rst-pin
+function mdss-ext-rst-pin-func
+
+device qcom,mdss_spi_ext.31
+state mdss_sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group mdss-ext-te-pin
+config 00010004
+config 00020009
+config 0000000d
+
+device qcom,mdss_spi_ext.31
+state mdss_sleep
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group mdss-ext-te-pin
+function mdss-ext-te-pin-func
+
+device qcom,mdss_spi_ext.31
+state mdss_sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group mdss-ext-rst-pin
+config 00010003
+config 00020009
+
+device qcom,mdss_spi_ext.31
+state mdss_sleep
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group mdss-ext-rst-pin
+function mdss-ext-rst-pin-func
+
+device 78ba000.spi
+state spi_default
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group spi0-active
+config 00000000
+config 000c0009
+
+device 78ba000.spi
+state spi_default
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group spi0-active
+function spi0-active-func
+
+device 78ba000.spi
+state spi_default
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group spi0-cs0-active
+config 00000000
+config 00020009
+
+device 78ba000.spi
+state spi_default
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group spi0-cs0-active
+function spi0-cs0-active-func
+
+device 78ba000.spi
+state spi_sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group spi0-suspend
+config 00010004
+config 00020009
+
+device 78ba000.spi
+state spi_sleep
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group spi0-suspend
+function spi0-suspend-func
+
+device 78ba000.spi
+state spi_sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group spi0-cs0-suspend
+config 00000000
+config 00020009
+
+device 78ba000.spi
+state spi_sleep
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group spi0-cs0-suspend
+function spi0-cs0-suspend-func
+
+device 78b9000.spi
+state spi_default
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group spi5-active
+config 00010003
+config 00080009
+
+device 78b9000.spi
+state spi_default
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group spi5-active
+function spi5-active-func
+
+device 78b9000.spi
+state spi_default
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group spi5-cs0-active
+config 00010003
+config 00080009
+config 00010011
+
+device 78b9000.spi
+state spi_default
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group spi5-cs0-active
+function spi5-cs0-active-func
+
+device 78b9000.spi
+state spi_default
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group spi5-miso-active
+config 00000000
+config 00080009
+
+device 78b9000.spi
+state spi_default
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group spi5-miso-active
+function spi5-miso-active-func
+
+device 78b9000.spi
+state spi_sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group spi5-suspend
+config 00000000
+config 00020009
+
+device 78b9000.spi
+state spi_sleep
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group spi5-suspend
+function spi5-suspend-func
+
+device 78b9000.spi
+state spi_sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group spi5-cs0-suspend
+config 00010003
+config 00020009
+config 00010011
+
+device 78b9000.spi
+state spi_sleep
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group spi5-cs0-suspend
+function spi5-cs0-suspend-func
+
+device 78b9000.spi
+state spi_sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group spi5-miso-suspend
+config 00000000
+config 00020009
+
+device 78b9000.spi
+state spi_sleep
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group spi5-miso-suspend
+function spi5-miso-suspend-func
+
+device matrix_keypad.70
+state default
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group matrix_keypad_row_default
+config 00010003
+config 00020009
+
+device matrix_keypad.70
+state default
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group matrix_keypad_row_default
+function matrix_keypad_row_default-func
+
+device matrix_keypad.70
+state default
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group matrix_keypad_col_default
+config 00000000
+config 00020009
+config 00000011
+
+device matrix_keypad.70
+state default
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group matrix_keypad_col_default
+function matrix_keypad_col_default-func
+
+device 7824900.sdhci
+state active
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group sdc1-clk
+config 00000000
+config 00100009
+
+device 7824900.sdhci
+state active
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group sdc1-cmd
+config 00010003
+config 000a0009
+
+device 7824900.sdhci
+state active
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group sdc1-data
+config 00010003
+config 000a0009
+
+device 7824900.sdhci
+state sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group sdc1-clk
+config 00000000
+config 00020009
+
+device 7824900.sdhci
+state sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group sdc1-cmd
+config 00010003
+config 00020009
+
+device 7824900.sdhci
+state sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group sdc1-data
+config 00010003
+config 00020009
+
+device 7864900.sdhci
+state active
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group sdc2-clk
+config 00000000
+config 00100009
+
+device 7864900.sdhci
+state active
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group sdc2-cmd
+config 00010003
+config 000a0009
+
+device 7864900.sdhci
+state active
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group sdc2-data
+config 00010003
+config 000a0009
+
+device 7864900.sdhci
+state sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group sdc2-clk
+config 00000000
+config 00020009
+
+device 7864900.sdhci
+state sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group sdc2-cmd
+config 00010003
+config 00020009
+
+device 7864900.sdhci
+state sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group sdc2-data
+config 00010003
+config 00020009
+
+device gpio_keys.71
+state tlmm_gpio_key_active
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group tlmm_gpio_key
+config 00010003
+config 00020009
+
+device gpio_keys.71
+state tlmm_gpio_key_active
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group tlmm_gpio_key
+function tlmm_gpio_key-func
+
+device gpio_keys.71
+state tlmm_gpio_key_suspend
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group tlmm_gpio_key
+config 00010003
+config 00020009
+
+device gpio_keys.71
+state tlmm_gpio_key_suspend
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group tlmm_gpio_key
+function tlmm_gpio_key-func
+
+device flashlight.68
+state flash_default
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group SY7807_pins
+config 00000000
+config 00020009
+
+device flashlight.68
+state flash_default
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group SY7807_pins
+function SY7807_pins-func
+
+device sound.72
+state cdc_lines_act
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group cdc-pdm-lines
+config 00080009
+
+device sound.72
+state cdc_lines_act
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group cdc-pdm-lines
+function cdc-pdm-lines-func
+
+device sound.72
+state cdc_lines_sus
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group cdc-pdm-lines
+config 00010004
+config 00020009
+
+device sound.72
+state cdc_lines_sus
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group cdc-pdm-lines
+function cdc-pdm-lines-func
+
+device a000000.qcom,wcnss-wlan
+state wcnss_default
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group wcnss_5wire_pins
+config 00010003
+config 00060009
+
+device a000000.qcom,wcnss-wlan
+state wcnss_default
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group wcnss_5wire_pins
+function wcnss_5wire_pins-func
+
+device a000000.qcom,wcnss-wlan
+state wcnss_sleep
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group wcnss_5wire_pins
+config 00010004
+config 00020009
+
+device a000000.qcom,wcnss-wlan
+state wcnss_sleep
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group wcnss_5wire_pins
+function wcnss_5wire_pins-func
+
+device a000000.qcom,wcnss-wlan
+state wcnss_gpio_default
+type CONFIGS_GROUP (4)
+controlling device 1000000.pinctrl
+group wcnss_5gpio_pins
+config 00010003
+config 00060009
+
+device a000000.qcom,wcnss-wlan
+state wcnss_gpio_default
+type MUX_GROUP (2)
+controlling device 1000000.pinctrl
+group wcnss_5gpio_pins
+function wcnss_5gpio_pins-func
+
+=== pinctrl/1000000.pinctrl/pinmux-pins ===
+Pinmux settings per pin
+Format: pin (name): mux_owner gpio_owner hog?
+pin 0 (gp-0): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 1 (gp-1): matrix_keypad.70 gp:912 function matrix_keypad_col_default-func group matrix_keypad_col_default
+pin 2 (gp-2): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 3 (gp-3): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 4 (gp-4): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 5 (gp-5): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 6 (gp-6): matrix_keypad.70 gp:917 function matrix_keypad_col_default-func group matrix_keypad_col_default
+pin 7 (gp-7): matrix_keypad.70 gp:918 function matrix_keypad_col_default-func group matrix_keypad_col_default
+pin 8 (gp-8): 78ba000.spi (GPIO UNCLAIMED) function spi0-suspend-func group spi0-suspend
+pin 9 (gp-9): 78ba000.spi (GPIO UNCLAIMED) function spi0-suspend-func group spi0-suspend
+pin 10 (gp-10): 78ba000.spi (GPIO UNCLAIMED) function spi0-cs0-suspend-func group spi0-cs0-suspend
+pin 11 (gp-11): 78ba000.spi (GPIO UNCLAIMED) function spi0-suspend-func group spi0-suspend
+pin 12 (gp-12): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 13 (gp-13): (MUX UNCLAIMED) gp:924
+pin 14 (gp-14): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 15 (gp-15): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 16 (gp-16): 78b9000.spi (GPIO UNCLAIMED) function spi5-suspend-func group spi5-suspend
+pin 17 (gp-17): 78b9000.spi (GPIO UNCLAIMED) function spi5-miso-suspend-func group spi5-miso-suspend
+pin 18 (gp-18): 78b9000.spi (GPIO UNCLAIMED) function spi5-cs0-suspend-func group spi5-cs0-suspend
+pin 19 (gp-19): 78b9000.spi (GPIO UNCLAIMED) function spi5-suspend-func group spi5-suspend
+pin 20 (gp-20): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 21 (gp-21): (MUX UNCLAIMED) gp:932
+pin 22 (gp-22): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 23 (gp-23): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 24 (gp-24): qcom,mdss_spi.30 gp:935 function mdss-te-pin-func group mdss-te-pin
+pin 25 (gp-25): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 26 (gp-26): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 27 (gp-27): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 28 (gp-28): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 29 (gp-29): 78b7000.i2c (GPIO UNCLAIMED) function pmx_i2c_3-func group pmx_i2c_3
+pin 30 (gp-30): 78b7000.i2c (GPIO UNCLAIMED) function pmx_i2c_3-func group pmx_i2c_3
+pin 31 (gp-31): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 32 (gp-32): flashlight.68 (GPIO UNCLAIMED) function SY7807_pins-func group SY7807_pins
+pin 33 (gp-33): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 34 (gp-34): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 35 (gp-35): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 36 (gp-36): (MUX UNCLAIMED) gp:947
+pin 37 (gp-37): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 38 (gp-38): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 39 (gp-39): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 40 (gp-40): a000000.qcom,wcnss-wlan (GPIO UNCLAIMED) function wcnss_5wire_pins-func group wcnss_5wire_pins
+pin 41 (gp-41): a000000.qcom,wcnss-wlan (GPIO UNCLAIMED) function wcnss_5wire_pins-func group wcnss_5wire_pins
+pin 42 (gp-42): a000000.qcom,wcnss-wlan (GPIO UNCLAIMED) function wcnss_5wire_pins-func group wcnss_5wire_pins
+pin 43 (gp-43): a000000.qcom,wcnss-wlan (GPIO UNCLAIMED) function wcnss_5wire_pins-func group wcnss_5wire_pins
+pin 44 (gp-44): a000000.qcom,wcnss-wlan (GPIO UNCLAIMED) function wcnss_5wire_pins-func group wcnss_5wire_pins
+pin 45 (gp-45): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 46 (gp-46): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 47 (gp-47): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 48 (gp-48): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 49 (gp-49): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 50 (gp-50): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 51 (gp-51): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 52 (gp-52): matrix_keypad.70 gp:963 function matrix_keypad_col_default-func group matrix_keypad_col_default
+pin 53 (gp-53): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 54 (gp-54): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 55 (gp-55): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 56 (gp-56): matrix_keypad.70 gp:967 function matrix_keypad_col_default-func group matrix_keypad_col_default
+pin 57 (gp-57): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 58 (gp-58): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 59 (gp-59): sound.72 (GPIO UNCLAIMED) function cdc-pdm-lines-func group cdc-pdm-lines
+pin 60 (gp-60): sound.72 (GPIO UNCLAIMED) function cdc-pdm-lines-func group cdc-pdm-lines
+pin 61 (gp-61): sound.72 (GPIO UNCLAIMED) function cdc-pdm-lines-func group cdc-pdm-lines
+pin 62 (gp-62): sound.72 (GPIO UNCLAIMED) function cdc-pdm-lines-func group cdc-pdm-lines
+pin 63 (gp-63): sound.72 (GPIO UNCLAIMED) function cdc-pdm-lines-func group cdc-pdm-lines
+pin 64 (gp-64): sound.72 (GPIO UNCLAIMED) function cdc-pdm-lines-func group cdc-pdm-lines
+pin 65 (gp-65): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 66 (gp-66): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 67 (gp-67): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 68 (gp-68): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 69 (gp-69): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 70 (gp-70): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 71 (gp-71): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 72 (gp-72): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 73 (gp-73): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 74 (gp-74): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 75 (gp-75): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 76 (gp-76): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 77 (gp-77): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 78 (gp-78): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 79 (gp-79): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 80 (gp-80): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 81 (gp-81): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 82 (gp-82): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 83 (gp-83): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 84 (gp-84): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 85 (gp-85): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 86 (gp-86): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 87 (gp-87): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 88 (gp-88): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 89 (gp-89): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 90 (gp-90): (MUX UNCLAIMED) gp:1001
+pin 91 (gp-91): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 92 (gp-92): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 93 (gp-93): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 94 (gp-94): matrix_keypad.70 gp:1005 function matrix_keypad_row_default-func group matrix_keypad_row_default
+pin 95 (gp-95): matrix_keypad.70 gp:1006 function matrix_keypad_row_default-func group matrix_keypad_row_default
+pin 96 (gp-96): matrix_keypad.70 gp:1007 function matrix_keypad_row_default-func group matrix_keypad_row_default
+pin 97 (gp-97): matrix_keypad.70 gp:1008 function matrix_keypad_row_default-func group matrix_keypad_row_default
+pin 98 (gp-98): gpio_keys.71 gp:1009 function tlmm_gpio_key-func group tlmm_gpio_key
+pin 99 (gp-99): matrix_keypad.70 gp:1010 function matrix_keypad_col_default-func group matrix_keypad_col_default
+pin 100 (gp-100): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 101 (gp-101): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 102 (gp-102): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 103 (gp-103): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 104 (gp-104): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 105 (gp-105): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 106 (gp-106): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 107 (gp-107): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 108 (gp-108): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 109 (gp-109): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 110 (gp-110): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 111 (gp-111): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 112 (gp-112): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 113 (qdsd-0): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 114 (qdsd-1): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 115 (qdsd-2): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 116 (qdsd-3): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 117 (qdsd-4): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 118 (qdsd-5): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 119 (sdc-0): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 120 (sdc-1): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 121 (sdc-2): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 122 (sdc-3): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 123 (sdc-4): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 124 (sdc-5): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+pin 125 (sdc-6): (MUX UNCLAIMED) (GPIO UNCLAIMED)
+=== regulator ===
+gdsc_mdss
+gdsc_oxili_gx
+gdsc_venus
+gdsc_venus_core0
+gdsc_vfe
+pm8909_l1
+pm8909_l10
+pm8909_l11
+pm8909_l12
+pm8909_l13
+pm8909_l14
+pm8909_l15
+pm8909_l17
+pm8909_l18
+pm8909_l2
+pm8909_l3
+pm8909_l3_corner_ao
+pm8909_l3_corner_so
+pm8909_l4
+pm8909_l5
+pm8909_l6
+pm8909_l7
+pm8909_l7_ao
+pm8909_l7_so
+pm8909_l8
+pm8909_l9
+pm8909_s1_corner
+pm8909_s1_corner_ao
+pm8909_s1_corner_so
+pm8909_s1_floor_corner
+pm8909_s2
+regulator-dummy
+supply_map
+=== mdp ===
+off
+perf
+reg
+stat
+vbif_off
+vbif_reg
+xlog
+=== qpnp_lbc / qpnp_vmbms / mmc0 / mmc1 ===
+--- mmc0 ---
+/system/bin/sh: cat: /sys/kernel/debug/mmc0/ios: Permission denied
+--- mmc1 ---
+/system/bin/sh: cat: /sys/kernel/debug/mmc1/ios: Permission denied

@@ -1,0 +1,1065 @@
+### uname -a
+Linux localhost 3.10.49-g8801858442f #1 SMP PREEMPT Wed Apr 27 11:27:47 CST 2022 armv7l
+### /proc/version
+Linux version 3.10.49-g8801858442f (serveradmin@bjfih026) (gcc version 4.8 (GCC) ) #1 SMP PREEMPT Wed Apr 27 11:27:47 CST 2022
+### /proc/cpuinfo
+processor	: 0
+model name	: ARMv7 Processor rev 5 (v7l)
+BogoMIPS	: 38.40
+Features	: swp half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 evtstrm 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc07
+CPU revision	: 5
+
+processor	: 1
+model name	: ARMv7 Processor rev 5 (v7l)
+BogoMIPS	: 38.40
+Features	: swp half thumb fastmult vfp edsp neon vfpv3 tls vfpv4 idiva idivt vfpd32 evtstrm 
+CPU implementer	: 0x41
+CPU architecture: 7
+CPU variant	: 0x0
+CPU part	: 0xc07
+CPU revision	: 5
+
+Hardware	: Qualcomm Technologies, Inc MSM8905
+Revision	: 0000
+Serial		: 0000000000000000
+Processor	: ARMv7 Processor rev 5 (v7l)
+### /proc/meminfo
+MemTotal:         409248 kB
+MemFree:           12840 kB
+Buffers:           33360 kB
+Cached:           133008 kB
+SwapCached:           44 kB
+Active:           113448 kB
+Inactive:         205360 kB
+Active(anon):      74720 kB
+Inactive(anon):    79936 kB
+Active(file):      38728 kB
+Inactive(file):   125424 kB
+Unevictable:        1208 kB
+Mlocked:               0 kB
+SwapTotal:        262140 kB
+SwapFree:         255904 kB
+Dirty:                 0 kB
+Writeback:             0 kB
+AnonPages:        153576 kB
+Mapped:            59352 kB
+Shmem:              1008 kB
+Slab:              29076 kB
+SReclaimable:      10308 kB
+SUnreclaim:        18768 kB
+KernelStack:        5168 kB
+PageTables:         3580 kB
+NFS_Unstable:          0 kB
+Bounce:                0 kB
+WritebackTmp:          0 kB
+CommitLimit:      466764 kB
+Committed_AS:     368712 kB
+VmallocTotal:     499712 kB
+VmallocUsed:       41592 kB
+VmallocChunk:     308756 kB
+### /proc/partitions
+major minor  #blocks  name
+
+ 253        0     262144 zram0
+ 179        0    3817472 mmcblk0
+ 179        1       1024 mmcblk0p1
+ 179        2       3072 mmcblk0p2
+ 179        3       3072 mmcblk0p3
+ 179        4       3072 mmcblk0p4
+ 179        5          1 mmcblk0p5
+ 179        6          8 mmcblk0p6
+ 179        7        512 mmcblk0p7
+ 179        8        512 mmcblk0p8
+ 179        9       1024 mmcblk0p9
+ 179       10       1024 mmcblk0p10
+ 179       11        512 mmcblk0p11
+ 179       12        512 mmcblk0p12
+ 179       13        768 mmcblk0p13
+ 179       14        768 mmcblk0p14
+ 179       15       1024 mmcblk0p15
+ 179       16       1024 mmcblk0p16
+ 179       17      10240 mmcblk0p17
+ 179       18        512 mmcblk0p18
+ 179       19        512 mmcblk0p19
+ 179       20       5120 mmcblk0p20
+ 179       21       1024 mmcblk0p21
+ 179       22      86016 mmcblk0p22
+ 179       23       1024 mmcblk0p23
+ 179       24         32 mmcblk0p24
+ 179       25       3072 mmcblk0p25
+ 179       26         16 mmcblk0p26
+ 179       27      25552 mmcblk0p27
+ 179       28      25600 mmcblk0p28
+ 179       29      32768 mmcblk0p29
+ 179       30     819200 mmcblk0p30
+ 179       31     204800 mmcblk0p31
+ 259        0       2048 mmcblk0p32
+ 259        1    2506735 mmcblk0p33
+ 179       32       4096 mmcblk0rpmb
+### /proc/mounts
+rootfs / rootfs ro,seclabel,relatime 0 0
+tmpfs /dev tmpfs rw,seclabel,nosuid,relatime,size=198480k,nr_inodes=49620,mode=755 0 0
+devpts /dev/pts devpts rw,seclabel,relatime,mode=600 0 0
+proc /proc proc rw,relatime 0 0
+sysfs /sys sysfs rw,seclabel,relatime 0 0
+selinuxfs /sys/fs/selinux selinuxfs rw,relatime 0 0
+debugfs /sys/kernel/debug debugfs rw,relatime 0 0
+none /acct cgroup rw,relatime,cpuacct 0 0
+none /sys/fs/cgroup tmpfs rw,seclabel,relatime,size=198480k,nr_inodes=49620,mode=750,gid=1000 0 0
+tmpfs /mnt tmpfs rw,seclabel,relatime,size=198480k,nr_inodes=49620,mode=755,gid=1000 0 0
+none /dev/cpuctl cgroup rw,relatime,cpu 0 0
+adb /dev/usb-ffs/adb functionfs rw,relatime 0 0
+/dev/block/bootdevice/by-name/system /system ext4 ro,seclabel,relatime,discard,data=ordered 0 0
+/dev/block/bootdevice/by-name/userdata /data ext4 rw,seclabel,nosuid,nodev,noatime,discard,noauto_da_alloc,data=ordered 0 0
+/dev/block/bootdevice/by-name/cache /cache ext4 rw,seclabel,nosuid,nodev,relatime,data=ordered 0 0
+/dev/block/bootdevice/by-name/persist /persist ext4 rw,seclabel,nosuid,nodev,relatime,data=ordered 0 0
+/dev/block/bootdevice/by-name/modem /firmware vfat ro,context=u:object_r:firmware_file:s0,relatime,uid=1000,gid=1000,fmask=0337,dmask=0227,codepage=437,iocharset=iso8859-1,shortname=lower,errors=remount-ro 0 0
+tmpfs /storage tmpfs rw,seclabel,relatime,size=198480k,nr_inodes=49620,mode=755,gid=1000 0 0
+/dev/fuse /mnt/runtime/default/emulated fuse rw,nosuid,nodev,noexec,noatime,user_id=1023,group_id=1023,default_permissions,allow_other 0 0
+/dev/fuse /storage/emulated fuse rw,nosuid,nodev,noexec,noatime,user_id=1023,group_id=1023,default_permissions,allow_other 0 0
+/dev/fuse /mnt/runtime/read/emulated fuse rw,nosuid,nodev,noexec,noatime,user_id=1023,group_id=1023,default_permissions,allow_other 0 0
+/dev/fuse /mnt/runtime/write/emulated fuse rw,nosuid,nodev,noexec,noatime,user_id=1023,group_id=1023,default_permissions,allow_other 0 0
+### /proc/modules
+wlan 4278683 0 - Live 0x00000000 (O)
+core_ctl 19009 0 - Live 0x00000000 (PO)
+### /proc/bus/input/devices
+I: Bus=0019 Vendor=0000 Product=0000 Version=0000
+N: Name="matrix_keypad"
+P: Phys=
+S: Sysfs=/devices/soc.0/matrix_keypad.70/input/input0
+U: Uniq=
+H: Handlers=kbd event0 
+B: PROP=0
+B: EV=100013
+B: KEY=c00 0 0 0 0 1 0 0 0 80 100000 0 40000800 1680 0 0 4ffc
+B: MSC=10
+
+I: Bus=0000 Vendor=0000 Product=0000 Version=0000
+N: Name="hall_sensor1"
+P: Phys=/dev/input/hall_sensor1
+S: Sysfs=/devices/soc.0/hall_sensor1.73/input/input1
+U: Uniq=
+H: Handlers=kbd event1 
+B: PROP=0
+B: EV=3
+B: KEY=2000000 0 0 0 0 0 0 0
+
+I: Bus=0000 Vendor=0000 Product=0000 Version=0000
+N: Name="qpnp_pon"
+P: Phys=qpnp_pon/input0
+S: Sysfs=/devices/virtual/input/input2
+U: Uniq=
+H: Handlers=kbd event2 
+B: PROP=10
+B: EV=3
+B: KEY=140000 0 0 0
+
+I: Bus=0019 Vendor=0001 Product=0001 Version=0100
+N: Name="gpio-keys"
+P: Phys=gpio-keys/input0
+S: Sysfs=/devices/soc.0/gpio_keys.71/input/input3
+U: Uniq=
+H: Handlers=kbd event3 
+B: PROP=0
+B: EV=3
+B: KEY=90000 0 0 0
+
+I: Bus=0000 Vendor=0000 Product=0000 Version=0000
+N: Name="msm8909-skub-snd-card Button Jack"
+P: Phys=ALSA
+S: Sysfs=/devices/soc.0/sound.72/sound/card0/input4
+U: Uniq=
+H: Handlers=kbd event4 
+B: PROP=10
+B: EV=3
+B: KEY=40 0 0 0 0 0 0 0 0 0 f0 4 0 0 0 c0000 0 0 0
+
+I: Bus=0000 Vendor=0000 Product=0000 Version=0000
+N: Name="msm8909-skub-snd-card Headset Jack"
+P: Phys=ALSA
+S: Sysfs=/devices/soc.0/sound.72/sound/card0/input5
+U: Uniq=
+H: Handlers=event5 
+B: PROP=0
+B: EV=21
+B: SW=1c0d4
+
+### /proc/interrupts
+           CPU0       CPU1       
+ 20:      30459       9872       GIC  arch_timer
+ 35:          0          0       GIC  apps_wdog_bark
+ 39:       4196       2892       GIC  arch_mem_timer
+ 56:          0          0       GIC  modem
+ 57:       4531          0       GIC  qcom,smd-modem
+ 58:          6          0       GIC  qcom,smsm-modem
+ 59:          5          0       GIC  smp2p
+ 61:          2          0       GIC  sps
+ 65:        381          0       GIC  kgsl-3d0
+ 73:          0          0       GIC  msm_iommu_global_cfg_irq
+ 75:          0          0       GIC  msm_iommu_global_cfg_irq
+ 76:          0          0       GIC  msm_vidc
+ 81:          2          0       GIC  csid
+ 82:          0          0       GIC  csid
+ 84:          2          0       GIC
+104:          0          0       GIC  MDP
+110:          0          0       GIC  csiphy
+127:          0          0       GIC  i2c-msm-v2-irq
+128:          0          0       GIC  i2c-msm-v2-irq
+129:        101          0       GIC  i2c-msm-v2-irq
+130:          0          0       GIC  i2c-msm-v2-irq
+131:        628          0       GIC  78b9000.spi
+132:          0          0       GIC  78ba000.spi
+135:          0          0       GIC  msm_iommu_secure_irq
+136:          0          0       GIC  msm_iommu_secure_irq
+137:          0          0       GIC  msm_iommu_secure_irq
+138:          0          0       GIC  msm_iommu_secure_irq
+142:          0          0       GIC  msm_iommu_secure_irq
+143:          0          0       GIC  msm_iommu_secure_irq
+144:          0          0       GIC  msm_iommu_secure_irq
+145:          0          0       GIC  msm_iommu_secure_irq
+152:          0          0       GIC  msm_iommu_secure_irq
+153:          0          0       GIC  msm_iommu_secure_irq
+154:          0          0       GIC  msm_iommu_secure_irq
+155:      12228          0       GIC  mmc0
+157:         13          0       GIC  mmc1
+166:       1403          0       GIC  msm_otg, msm_hsusb
+170:         28          0       GIC  7824900.sdhci
+172:          0          0       GIC  msm_otg
+174:        431          0       GIC  qcom,smd-wcnss
+175:          5          0       GIC  smp2p
+176:          0          0       GIC  qcom,smsm-wcnss
+177:       2115          0       GIC  wcnss_wlan
+178:        546          0       GIC  wcnss_wlan
+181:          0          0       GIC  wcnss
+182:          0          0       GIC  msm_iommu_secure_irq
+184:          0          0       GIC  msm_iommu_secure_irq
+200:      11917       2011       GIC  qcom,smd-rpm
+203:        316        206       GIC  601d0.qcom,mpm
+215:        697          0       GIC  408000.qcom,cpu-bwmon
+216:          0          0       GIC  tsens_interrupt
+222:         54          0       GIC  200f000.qcom,spmi
+224:         27          0       GIC  spdm_bw_hyp
+239:          0          0       GIC  sps
+240:       5070          0       GIC  1000000.pinctrl
+253:          4          0       GIC  7864900.sdhci
+255:          0          0       GIC  msm_iommu_secure_irq
+256:          0          0       GIC  msm_iommu_secure_irq
+257:          0          0       GIC  msm_iommu_secure_irq
+260:          0          0       GIC  msm_iommu_secure_irq
+261:          0          0       GIC  msm_iommu_secure_irq
+262:          0          0       GIC  msm_iommu_secure_irq
+263:          0          0       GIC  msm_iommu_secure_irq
+264:          0          0       GIC  msm_iommu_secure_irq
+265:          0          0       GIC  msm_iommu_secure_irq
+270:       2079          0       GIC  sps
+273:          0          0       GIC  msm_iommu_secure_irq
+274:          0          0       GIC  msm_iommu_secure_irq
+288:          6          0  qpnp-int  qpnp_kpdpwr_status
+289:          0          0  qpnp-int  qpnp_resin_status
+292:          1          0  qpnp-int  qpnp_adc_tm_high_interrupt
+293:          0          0  qpnp-int  qpnp_adc_tm_low_interrupt
+294:          0          0  qpnp-int  qpnp_rtc_alarm
+296:          0          0  qpnp-int  chg_failed
+297:          2          0  qpnp-int  fastchg
+299:          0          0  qpnp-int  batt_temp
+300:          0          0  qpnp-int  batt_pres
+301:          0          0  qpnp-int  usb_overtemp
+302:          1          0  qpnp-int  chg_gone
+303:          2          0  qpnp-int  usbin_valid
+304:          0          0  qpnp-int  pm8909_tz
+307:         40          0  qpnp-int  fifo_update_done
+308:          0          0  qpnp-int  fsm_state_change
+312:          0          0  qpnp-int  Elect Insert
+313:          0          0  qpnp-int  Button Release detect
+314:          0          0  qpnp-int  Button Press detect
+315:          0          0  qpnp-int  Elect Remove
+316:          0          0  qpnp-int  mbhc sw intr
+318:          0          0  qpnp-int  HPH_R OCP detect
+319:          0          0  qpnp-int  HPH_L OCP detect
+323:          0          0  msm_tlmm_irq  hall_sensor1_irq
+421:       4748          9  msm_tlmm_irq  TE_GPIO
+422:          0          0  msm_tlmm_irq  matrix-keypad
+423:         10          0  msm_tlmm_irq  matrix-keypad
+424:         16          0  msm_tlmm_irq  matrix-keypad
+425:        285          1  msm_tlmm_irq  matrix-keypad
+426:          0          0  smp2p_gpio  wcnss
+427:          1          0  smp2p_gpio  error_ready_interrupt
+428:          1          0  smp2p_gpio  wcnss
+429:          0          0  smp2p_gpio  wcnss
+458:          0          0  smp2p_gpio  modem
+459:          1          0  smp2p_gpio  error_ready_interrupt
+460:          1          0  smp2p_gpio  modem
+461:          0          0  smp2p_gpio  modem
+490:          0          0  msm_tlmm_irq  volume_up
+491:          0          0  msm_tlmm_irq  end_key
+IPI0:          0          6  CPU wakeup interrupts
+IPI1:         66         66  Timer broadcast interrupts
+IPI2:      19805      27939  Rescheduling interrupts
+IPI3:          0          0  Function call interrupts
+IPI4:        412       1422  Single function call interrupts
+IPI5:          0          0  CPU stop interrupts
+IPI6:          0          0  CPU backtrace
+Err:          0
+### /proc/iomem
+/system/bin/sh: cat: /proc/iomem: Permission denied
+### /sys/devices/soc0
+accessory_chip=0
+build_id=8909A-DAASANAZA-40000000
+foundry_id=0
+hw_platform=QRD
+image_crm_version=bjfih026
+image_variant=DAASANAZA
+image_version=00:BOOT.BF.3.1.2.C2.2-00016
+machine=Snapdragon
+oem_efuse=non-efuse,boot1:nolock
+platform_subtype=QRD
+platform_subtype_id=0
+platform_version=65536
+pmic_die_revision=65537
+pmic_model=65549
+raw_id=148
+raw_version=0
+revision=2.0
+select_image=0
+soc_id=331
+uevent=
+vendor=Qualcomm
+### /sys/class/graphics
+--- /sys/class/graphics/fb0 ---
+[name]
+mdssfb_d0000
+[virtual_size]
+240,640
+[bits_per_pixel]
+16
+[mode]
+[modes]
+U:240x320p-0
+[msm_fb_panel_info]
+pu_en=0
+xstart=0
+walign=0
+ystart=0
+halign=0
+min_w=0
+min_h=0
+roi_merge=0
+dyn_fps_en=0
+min_fps=0
+max_fps=0
+panel_name=gc9305_second qvga command mode spi panel
+primary_panel=1
+[msm_fb_type]
+spi panel
+[msm_fb_split]
+0 0
+--- /sys/class/graphics/fb1 ---
+[name]
+mdssfb_d0000
+[virtual_size]
+240,480
+[bits_per_pixel]
+16
+[mode]
+[modes]
+U:240x240p-0
+[msm_fb_panel_info]
+pu_en=0
+xstart=0
+walign=0
+ystart=0
+halign=0
+min_w=0
+min_h=0
+roi_merge=0
+dyn_fps_en=0
+min_fps=0
+max_fps=0
+panel_name=gc9305_second qvga command mode spi ext panel
+primary_panel=0
+[msm_fb_type]
+spi panel
+[msm_fb_split]
+0 0
+### /sys/bus/i2c/devices
+2-0028: name=nq-nci modalias=i2c:nq-nci
+3-0002: name=camera modalias=i2c:camera
+3-0003: name=actuator modalias=i2c:actuator
+3-006d: name=eeprom modalias=i2c:eeprom
+i2c-1: name=MSM-I2C-v2-adapter modalias=
+i2c-2: name=MSM-I2C-v2-adapter modalias=
+i2c-3: name=MSM-I2C-v2-adapter modalias=
+i2c-4: name=MSM-I2C-v2-adapter modalias=
+### /sys/bus/spi/devices
+spi0.0: modalias=spi:ese driver=
+spi5.0: modalias=spi:mdss-spi-client driver=../../../../../../bus/spi/drivers/mdss-spi-client
+### /sys/bus/platform/devices
+0.qcom,msm-cpufreq
+0.qcom,rmtfs_sharedmem
+1000000.pinctrl
+1800000.qcom,gcc
+1800000.qcom,rpmcc
+184c018.qcom,gdsc
+184c028.qcom,gdsc
+184d078.qcom,gdsc
+1858034.qcom,gdsc
+185901c.qcom,gdsc
+1874000.qcom,cc-debug
+19.qcom,ion-heap
+1905000.qcom,ipc-spinlock
+1941000.qpdi
+1946000.qcom,supply-lm
+1a.qcom,ion-heap
+1a00000.qcom,mdss_mdp
+1ac8000.qcom,mdss_dsi
+1ac8300.qcom,mdss_dsi_pll
+1b.qcom,ion-heap
+1b08000.qcom,csid
+1b08400.qcom,csid
+1b0a000.qcom,ispif
+1b0ac00.qcom,csiphy
+1b10000.qcom,vfe
+1c.qcom,ion-heap
+1c00000.qcom,kgsl-3d0
+1d00000.qcom,vidc
+1de0000.qcom,venus
+1e00000.qcom,iommu
+1e22000.qcom,iommu-ctx
+1e23000.qcom,iommu-ctx
+1e24000.qcom,iommu-ctx
+1e25000.qcom,iommu-ctx
+1e27000.qcom,iommu-ctx
+1e28000.qcom,iommu-ctx
+1e29000.qcom,iommu-ctx
+1e2a000.qcom,iommu-ctx
+1e31000.qcom,iommu-ctx
+1e32000.qcom,iommu-ctx
+1e33000.qcom,iommu-ctx
+1e34000.qcom,iommu-ctx
+1e35000.qcom,iommu-ctx
+1e36000.qcom,iommu-ctx
+1e37000.qcom,iommu-ctx
+1e38000.qcom,iommu-ctx
+1e39000.qcom,iommu-ctx
+1e3a000.qcom,iommu-ctx
+1e3b000.qcom,iommu-ctx
+1e3c000.qcom,iommu-ctx
+1e3d000.qcom,iommu-ctx
+1e3f000.qcom,iommu-ctx
+1f00000.qcom,iommu
+1f09000.qcom,iommu-ctx
+1f0a000.qcom,iommu-ctx
+200000.qcom,rpm-rbcpr-stats
+200f000.qcom,spmi
+22000.qrng
+29dba0.qcom,rpm-stats
+29dc00.qcom,rpm-log
+4044000.qcom,bam_dmux
+408000.qcom,cpu-bwmon
+4080000.qcom,mss
+410000.qcom,gpu-bwmon
+4a3000.qcom,mpm2-sleep-counter
+4a8000.tsens
+4ab000.restart
+580000.ad-hoc-bus
+5e01c.fuse
+5e01c.jtagfuse
+60150.qcom,rpm-master-stats
+601d0.qcom,mpm
+720000.qcedev
+720000.qcrypto
+770600c.qcom,avtimer
+7824900.sdhci
+7864900.sdhci
+7884000.qcom,sps-dma
+78af000.serial
+78b5000.i2c
+78b6000.i2c
+78b7000.i2c
+78b8000.i2c
+78b9000.spi
+78ba000.spi
+78c4000.qcom,usbbam
+78d9000.usb
+801000.csr
+802000.stm
+810000.cti
+811000.cti
+812000.cti
+813000.cti
+814000.cti
+815000.cti
+816000.cti
+817000.cti
+818000.cti
+820000.tpiu
+821000.funnel
+824000.replicator
+825000.tmc
+826000.tmc
+830000.cti
+835000.cti
+838000.cti
+83c000.cti
+84c000.etm
+84c000.jtagmm
+84d000.etm
+84d000.jtagmm
+84e000.etm
+84e000.jtagmm
+84f000.etm
+84f000.jtagmm
+851000.cti
+852000.cti
+853000.cti
+854000.cti
+855000.funnel
+8600000.qcom,msm-imem
+86000c8.android_usb
+8600664.qcom,pm
+8600720.tz-log
+868000.funnel
+869000.funnel
+86c000.hwevent
+86d000.dbgui
+87ce0000.qcom,dsp_sharedmem
+87cf0000.qcom,mdm_sharedmem
+87d00000.qcom,smem
+87e00000.qseecom
+APPS_FM.6
+APPS_RIVA_ANT_CMD.6
+APPS_RIVA_ANT_DATA.6
+APPS_RIVA_BT_ACL.6
+APPS_RIVA_BT_CMD.6
+APPS_RIVA_CTRL.6
+APPS_RIVA_DATA.6
+DATA1.0
+DATA11.0
+DATA2.0
+DATA3.0
+DATA4.0
+DATA40.0
+DATA5_CNTL.0
+DIAG.0
+DIAG_2.0
+DIAG_2_CMD.0
+DIAG_CMD.0
+DIAG_CNTL.0
+DS.0
+IPCRTR.0
+IPCRTR.6
+SSM_RTR_MODEM_APPS.0
+SVC00000001:00000001.1
+SVC00000002:00000001.1
+SVC00000003:00000001.1
+SVC00000004:00000001.1
+SVC00000005:00000001.1
+SVC00000007:00000001.1
+SVC00000008:00000001.1
+SVC00000009:00000002.1
+SVC0000000a:00000002.1
+SVC0000000b:00000001.1
+SVC0000000c:00000001.1
+SVC0000000e:00000001.1
+SVC0000000f:00000001.1
+SVC0000000f:00000001.2
+SVC00000010:00000002.1
+SVC00000011:00000001.1
+SVC00000012:00000001.1
+SVC00000016:00000001.1
+SVC00000017:00000001.1
+SVC00000018:00000001.1
+SVC0000001a:00000001.1
+SVC0000001c:00000101.1
+SVC0000001d:00000001.1
+SVC00000021:00000001.1
+SVC00000022:00000001.1
+SVC00000024:00000001.1
+SVC00000029:00000101.1
+SVC0000002a:00000001.1
+SVC0000002b:00001202.1
+SVC0000002f:00000001.1
+SVC00000030:00000001.1
+SVC00000034:00000101.1
+SVC00000035:00001001.1
+SVC00000036:00000001.1
+SVC00000037:00000201.1
+SVC00000044:00000001.1
+SVC00000047:00000001.1
+SVC00000100:00000100.1
+SVC000002ff:00000101.1
+SVC00000302:00000001.1
+SVC00001000:00000001.1
+SVC00001000:00000002.1
+SVC00001000:00000003.1
+SVC00001000:00000004.1
+SVC00001000:00000005.1
+SVC00001000:00000006.1
+WCNSS_CTRL.6
+WLAN_CTRL.6
+a000000.qcom,wcnss-wlan
+a21b000.qcom,pronto
+alarmtimer
+apr_apps2.0
+apr_audio_svc.0
+b000000.interrupt-controller
+b011008.qcom,smp2p-modem
+b011008.qcom,smp2p-wcnss
+b011050.qcom,clock-a7
+b012000.qcom,spm
+b017000.qcom,wdt
+b020000.timer
+b088008.qcom,cpu-sleep-status
+b089000.qcom,spm
+b099000.qcom,spm
+bam_dmux_ch_0.2
+cpu-pmu.42
+devfreq_spdm_cpu.28
+devfreq_spdm_gov.29
+flashlight.68
+gpio_keys.71
+hall_sensor1.73
+matrix_keypad.70
+mcd.65
+modem_etm0.26
+msm_hsusb
+qcom,camera-led-flash.69
+qcom,client_1.126
+qcom,cpubw.34
+qcom,gcc-mdss.33
+qcom,gpubw.23
+qcom,iommu-domains.22
+qcom,ion.1
+qcom,ipc_router.19
+qcom,ipc_router_modem_xprt.20
+qcom,ipc_router_wcnss_xprt.21
+qcom,iris-fm.41
+qcom,lpm-levels.66
+qcom,lpm-workarounds.67
+qcom,mdss_fb1_primary.125
+qcom,mdss_fb_primary.124
+qcom,mdss_spi.30
+qcom,mdss_spi_ext.31
+qcom,memshare.46
+qcom,msm-adsp-loader.64
+qcom,msm-audio-ion.63
+qcom,msm-cam.18
+qcom,msm-compress-dsp.49
+qcom,msm-dai-fe.53
+qcom,msm-dai-mi2s.57
+qcom,msm-dai-q6-afe-proxy-rx.142
+qcom,msm-dai-q6-afe-proxy-tx.143
+qcom,msm-dai-q6-be-afe-pcm-rx.140
+qcom,msm-dai-q6-be-afe-pcm-tx.141
+qcom,msm-dai-q6-bt-a2dp-rx.137
+qcom,msm-dai-q6-bt-sco-rx.135
+qcom,msm-dai-q6-bt-sco-tx.136
+qcom,msm-dai-q6-hdmi.58
+qcom,msm-dai-q6-incall-music-2-rx.147
+qcom,msm-dai-q6-incall-music-rx.146
+qcom,msm-dai-q6-incall-record-rx.144
+qcom,msm-dai-q6-incall-record-tx.145
+qcom,msm-dai-q6-int-fm-rx.138
+qcom,msm-dai-q6-int-fm-tx.139
+qcom,msm-dai-q6-mi2s-prim.148
+qcom,msm-dai-q6-mi2s-quat.150
+qcom,msm-dai-q6-mi2s-sec.149
+qcom,msm-dai-q6-mi2s-tert.151
+qcom,msm-dai-q6-sb-0-rx.127
+qcom,msm-dai-q6-sb-0-tx.128
+qcom,msm-dai-q6-sb-1-rx.129
+qcom,msm-dai-q6-sb-1-tx.130
+qcom,msm-dai-q6-sb-3-rx.131
+qcom,msm-dai-q6-sb-3-tx.132
+qcom,msm-dai-q6-sb-4-rx.133
+qcom,msm-dai-q6-sb-4-tx.134
+qcom,msm-dai-q6.60
+qcom,msm-lsm-client.59
+qcom,msm-pcm-afe.54
+qcom,msm-pcm-hostless.61
+qcom,msm-pcm-loopback.56
+qcom,msm-pcm-low-latency.47
+qcom,msm-pcm-lpa.48
+qcom,msm-pcm-routing.45
+qcom,msm-pcm-voice.51
+qcom,msm-pcm.44
+qcom,msm-pri-auxpcm.62
+qcom,msm-rtb.43
+qcom,msm-stub-codec.52
+qcom,msm-thermal.37
+qcom,msm-voice-svc.55
+qcom,msm-voip-dsp.50
+qcom,rpm-smd.38
+qcom,sensor-information.36
+qcom,smd-modem.74
+qcom,smd-rpm.78
+qcom,smd-wcnss.76
+qcom,smdpkt.40
+qcom,smdtty.39
+qcom,smp2pgpio-smp2p-1-in.6
+qcom,smp2pgpio-smp2p-1-out.8
+qcom,smp2pgpio-smp2p-4-in.10
+qcom,smp2pgpio-smp2p-4-out.12
+qcom,smp2pgpio-smp2p-7-in.2
+qcom,smp2pgpio-smp2p-7-out.4
+qcom,smp2pgpio-ssr-smp2p-1-in.16
+qcom,smp2pgpio-ssr-smp2p-1-out.17
+qcom,smp2pgpio-ssr-smp2p-4-in.14
+qcom,smp2pgpio-ssr-smp2p-4-out.15
+qcom,smp2pgpio_test_smp2p_1_in.7
+qcom,smp2pgpio_test_smp2p_1_out.9
+qcom,smp2pgpio_test_smp2p_4_in.11
+qcom,smp2pgpio_test_smp2p_4_out.13
+qcom,smp2pgpio_test_smp2p_7_in.3
+qcom,smp2pgpio_test_smp2p_7_out.5
+qcom,smsm-modem.75
+qcom,smsm-wcnss.77
+qcom,sps.35
+reg-dummy
+regulator-l1.103
+regulator-l10.116
+regulator-l11.117
+regulator-l12.118
+regulator-l13.119
+regulator-l14.120
+regulator-l15.121
+regulator-l17.122
+regulator-l18.123
+regulator-l2.104
+regulator-l3-corner-ao.106
+regulator-l3-corner-so.107
+regulator-l3.105
+regulator-l4.108
+regulator-l5.109
+regulator-l6.110
+regulator-l7-ao.112
+regulator-l7-so.113
+regulator-l7.111
+regulator-l8.114
+regulator-l9.115
+regulator-s1-corner-ao.99
+regulator-s1-corner-so.101
+regulator-s1-corner.98
+regulator-s1-floor-corner.100
+regulator-s2.102
+regulatory.0
+rpm-regulator-ldoa1.81
+rpm-regulator-ldoa10.90
+rpm-regulator-ldoa11.91
+rpm-regulator-ldoa12.92
+rpm-regulator-ldoa13.93
+rpm-regulator-ldoa14.94
+rpm-regulator-ldoa15.95
+rpm-regulator-ldoa17.96
+rpm-regulator-ldoa18.97
+rpm-regulator-ldoa2.82
+rpm-regulator-ldoa3.83
+rpm-regulator-ldoa4.84
+rpm-regulator-ldoa5.85
+rpm-regulator-ldoa6.86
+rpm-regulator-ldoa7.87
+rpm-regulator-ldoa8.88
+rpm-regulator-ldoa9.89
+rpm-regulator-smpa1.79
+rpm-regulator-smpa2.80
+rpm_etm0.24
+rpm_requests.15
+snd-soc-dummy
+soc.0
+sound.72
+static-rules.27
+sys_mon.6
+timer.32
+wcn_etm0.25
+### /sys/class/leds
+button-backlight: max=40 trigger=[none] usb-online flashlight-trigger mmc0 mmc1 bms-online battery-charging-or-full battery-charging battery-full battery-charging-blink-full-solid 
+flashlight: max=255 trigger=none usb-online [flashlight-trigger] mmc0 mmc1 bms-online battery-charging-or-full battery-charging battery-full battery-charging-blink-full-solid 
+lcd-backlight: max=255 trigger=[none] usb-online flashlight-trigger mmc0 mmc1 bms-online battery-charging-or-full battery-charging battery-full battery-charging-blink-full-solid 
+red: max=255 trigger=[none] usb-online flashlight-trigger mmc0 mmc1 bms-online battery-charging-or-full battery-charging battery-full battery-charging-blink-full-solid 
+torch-light0: max=255 trigger=[none] usb-online flashlight-trigger mmc0 mmc1 bms-online battery-charging-or-full battery-charging battery-full battery-charging-blink-full-solid 
+### /sys/class/power_supply
+--- battery ---
+POWER_SUPPLY_NAME=battery
+POWER_SUPPLY_CHARGING_ENABLED=1
+POWER_SUPPLY_STATUS=Charging
+POWER_SUPPLY_CHARGE_TYPE=Fast
+POWER_SUPPLY_HEALTH=Good
+POWER_SUPPLY_PRESENT=1
+POWER_SUPPLY_VOLTAGE_MAX_DESIGN=4400000
+POWER_SUPPLY_VOLTAGE_MIN_DESIGN=4524000
+POWER_SUPPLY_VOLTAGE_NOW=3935772
+POWER_SUPPLY_CAPACITY=19
+POWER_SUPPLY_CURRENT_NOW=-841615
+POWER_SUPPLY_TEMP=261
+POWER_SUPPLY_TEMP_COOL=150
+POWER_SUPPLY_TEMP_WARM=450
+POWER_SUPPLY_SYSTEM_TEMP_LEVEL=0
+POWER_SUPPLY_BATT_ID=950
+POWER_SUPPLY_=(null)
+# <stripped non-ASCII kernel uevent line>
+# <stripped non-ASCII kernel uevent line>
+# <stripped non-ASCII kernel uevent line>
+# <stripped non-ASCII kernel uevent line>
+# <stripped non-ASCII kernel uevent line>
+# <stripped non-ASCII kernel uevent line>
+# <stripped non-ASCII kernel uevent line>
+# <stripped non-ASCII kernel uevent line>
+# <stripped non-ASCII kernel uevent line>
+# <stripped non-ASCII kernel uevent line>
+# <stripped non-ASCII kernel uevent line>
+--- bms ---
+POWER_SUPPLY_NAME=bms
+POWER_SUPPLY_CAPACITY=19
+POWER_SUPPLY_STATUS=Charging
+POWER_SUPPLY_RESISTANCE=206
+POWER_SUPPLY_RESISTANCE_CAPACITIVE=50
+POWER_SUPPLY_RESISTANCE_NOW=208
+POWER_SUPPLY_CURRENT_NOW=-841615
+POWER_SUPPLY_VOLTAGE_OCV=3744536
+POWER_SUPPLY_HI_POWER=0
+POWER_SUPPLY_LOW_POWER=1
+POWER_SUPPLY_BATTERY_TYPE=FIH1500
+POWER_SUPPLY_TEMP=261
+POWER_SUPPLY_CYCLE_COUNT=-22
+POWER_SUPPLY_RESISTANCE_ID=220
+--- usb ---
+POWER_SUPPLY_NAME=usb
+POWER_SUPPLY_HEALTH=Unknown
+POWER_SUPPLY_PRESENT=1
+POWER_SUPPLY_ONLINE=1
+POWER_SUPPLY_VOLTAGE_MAX=0
+POWER_SUPPLY_CURRENT_MAX=500000
+POWER_SUPPLY_SCOPE=Device
+POWER_SUPPLY_TYPE=USB
+POWER_SUPPLY_VOLTAGE_NOW=-19
+### /sys/class/regulator
+regulator.0: name=regulator-dummy state= uV=
+regulator.1: name=pm8909_s1_corner state=enabled uV=5
+regulator.10: name=pm8909_l3_corner_so state=disabled uV=1
+regulator.11: name=pm8909_l4 state=disabled uV=1800000
+regulator.12: name=pm8909_l5 state=enabled uV=1800000
+regulator.13: name=pm8909_l6 state=enabled uV=1800000
+regulator.14: name=pm8909_l7 state=enabled uV=1800000
+regulator.15: name=pm8909_l7_ao state=enabled uV=1800000
+regulator.16: name=pm8909_l7_so state=disabled uV=1800000
+regulator.17: name=pm8909_l8 state=disabled uV=2850000
+regulator.18: name=pm8909_l9 state=disabled uV=3000000
+regulator.19: name=pm8909_l10 state=disabled uV=1225000
+regulator.2: name=pm8909_s1_corner_ao state=enabled uV=7
+regulator.20: name=pm8909_l11 state=disabled uV=1800000
+regulator.21: name=pm8909_l12 state=disabled uV=1800000
+regulator.22: name=pm8909_l13 state=enabled uV=3075000
+regulator.23: name=pm8909_l14 state=disabled uV=1800000
+regulator.24: name=pm8909_l15 state=disabled uV=1800000
+regulator.25: name=pm8909_l17 state=enabled uV=2850000
+regulator.26: name=pm8909_l18 state=disabled uV=2700000
+regulator.27: name=gdsc_venus state=disabled uV=
+regulator.28: name=gdsc_mdss state=enabled uV=
+regulator.29: name=gdsc_vfe state=disabled uV=
+regulator.3: name=pm8909_s1_floor_corner state=disabled uV=1
+regulator.30: name=gdsc_oxili_gx state=disabled uV=
+regulator.31: name=gdsc_venus_core0 state=disabled uV=
+regulator.4: name=pm8909_s1_corner_so state=disabled uV=1
+regulator.5: name=pm8909_s2 state=enabled uV=1850000
+regulator.6: name=pm8909_l1 state=disabled uV=1000000
+regulator.7: name=pm8909_l2 state=enabled uV=1200000
+regulator.8: name=pm8909_l3 state=disabled uV=1
+regulator.9: name=pm8909_l3_corner_ao state=disabled uV=1
+### /sys/class/thermal
+thermal_zone0: type=pa_therm0 temp=26
+thermal_zone1: type=xo_therm temp=29
+thermal_zone10: type=bms temp=26100
+thermal_zone11: type=battery temp=26100
+thermal_zone2: type=xo_therm_buf temp=29
+thermal_zone3: type=case_therm temp=27
+thermal_zone4: type=tsens_tz_sensor0 temp=37
+thermal_zone5: type=tsens_tz_sensor1 temp=37
+thermal_zone6: type=tsens_tz_sensor2 temp=35
+thermal_zone7: type=tsens_tz_sensor3 temp=40
+thermal_zone8: type=tsens_tz_sensor4 temp=40
+thermal_zone9: type=pm8909_tz temp=38409
+### /sys/class/sensors
+### /sys/class/input
+event0: name=matrix_keypad phys= path=/sys/devices/soc.0/matrix_keypad.70/input/input0
+event1: name=hall_sensor1 phys=/dev/input/hall_sensor1 path=/sys/devices/soc.0/hall_sensor1.73/input/input1
+event2: name=qpnp_pon phys=qpnp_pon/input0 path=/sys/devices/virtual/input/input2
+event3: name=gpio-keys phys=gpio-keys/input0 path=/sys/devices/soc.0/gpio_keys.71/input/input3
+event4: name=msm8909-skub-snd-card Button Jack phys=ALSA path=/sys/devices/soc.0/sound.72/sound/card0/input4
+event5: name=msm8909-skub-snd-card Headset Jack phys=ALSA path=/sys/devices/soc.0/sound.72/sound/card0/input5
+### /sys/class/sound
+ 0 [msm8909skubsndc]: msm8909-skub-sn - msm8909-skub-snd-card
+                      msm8909-skub-snd-card
+  2: [ 0-45]: hardware dependent
+  3: [ 0-37]: hardware dependent
+  4: [ 0-32]: hardware dependent
+  5: [ 0-34]: hardware dependent
+  6: [ 0-31]: hardware dependent
+  7: [ 0-30]: hardware dependent
+  8: [ 0-14]: hardware dependent
+  9: [ 0-13]: hardware dependent
+ 10: [ 0-15]: hardware dependent
+ 11: [ 0-16]: hardware dependent
+ 12: [ 0-10]: hardware dependent
+ 13: [ 0- 9]: hardware dependent
+ 14: [ 0- 8]: hardware dependent
+ 15: [ 0- 7]: hardware dependent
+ 16: [ 0- 6]: hardware dependent
+ 17: [ 0- 5]: hardware dependent
+ 18: [ 0-12]: hardware dependent
+ 19: [ 0-11]: hardware dependent
+ 20: [ 0-28]: digital audio playback
+ 21: [ 0-28]: digital audio capture
+ 22: [ 0-27]: digital audio playback
+ 23: [ 0-27]: digital audio capture
+ 24: [ 0-26]: digital audio playback
+ 25: [ 0-26]: digital audio capture
+ 26: [ 0-25]: digital audio playback
+ 27: [ 0-24]: ?
+ 28: [ 0-23]: digital audio capture
+ 29: [ 0-22]: digital audio capture
+ 30: [ 0-21]: digital audio capture
+ 31: [ 0-20]: digital audio capture
+ 33:        : timer
+ 34: [ 0-19]: digital audio capture
+ 35: [ 0-18]: digital audio playback
+ 36: [ 0-18]: digital audio capture
+ 37: [ 0-17]: digital audio playback
+ 38: [ 0-17]: digital audio capture
+ 39: [ 0-16]: digital audio playback
+ 40: [ 0-16]: digital audio capture
+ 41: [ 0-15]: digital audio playback
+ 42: [ 0-15]: digital audio capture
+ 43: [ 0-14]: digital audio playback
+ 44: [ 0-14]: digital audio capture
+ 45: [ 0-13]: digital audio playback
+ 46: [ 0-13]: digital audio capture
+ 47: [ 0-12]: digital audio playback
+ 48: [ 0-12]: digital audio capture
+ 49: [ 0-11]: digital audio capture
+ 50: [ 0-10]: digital audio playback
+ 51: [ 0-10]: digital audio capture
+ 52: [ 0- 9]: ?
+ 53: [ 0- 8]: digital audio capture
+ 54: [ 0- 7]: digital audio playback
+ 55: [ 0- 6]: digital audio playback
+ 56: [ 0- 6]: digital audio capture
+ 57: [ 0- 5]: digital audio playback
+ 58: [ 0- 4]: digital audio playback
+ 59: [ 0- 3]: digital audio playback
+ 60: [ 0- 3]: digital audio capture
+ 61: [ 0- 2]: digital audio playback
+ 62: [ 0- 2]: digital audio capture
+ 63: [ 0- 1]: digital audio playback
+ 65: [ 0- 1]: digital audio capture
+ 66: [ 0- 0]: digital audio playback
+ 67: [ 0- 0]: digital audio capture
+ 68: [ 0-1000]: hardware dependent
+ 69: [ 0]   : control
+00-00: MultiMedia1 (*) :  : playback 1 : capture 1
+00-01: MultiMedia2 (*) :  : playback 1 : capture 1
+00-02: CS-Voice (*) :  : playback 1 : capture 1
+00-03: VoIP (*) :  : playback 1 : capture 1
+00-04: LPA (*) :  : playback 1
+00-05: Primary MI2S_RX Hostless (*) :  : playback 1
+00-06: INT_FM Hostless (*) :  : playback 1 : capture 1
+00-07: AFE-PROXY RX msm-stub-rx-7 :  : playback 1
+00-08: AFE-PROXY TX msm-stub-tx-8 :  : capture 1
+00-09: (COMPR) :  : playback 1
+00-10: AUXPCM Hostless (*) :  : playback 1 : capture 1
+00-11: Tertiary MI2S_TX Hostless (*) :  : capture 1
+00-12: MultiMedia5 (*) :  : playback 1 : capture 1
+00-13: Voice2 (*) :  : playback 1 : capture 1
+00-14: MultiMedia9 (*) :  : playback 1 : capture 1
+00-15: VoLTE (*) :  : playback 1 : capture 1
+00-16: VoWLAN (*) :  : playback 1 : capture 1
+00-17: INT_HFP_BT Hostless (*) :  : playback 1 : capture 1
+00-18: MultiMedia6 (*) :  : playback 1 : capture 1
+00-19: Listen 1 Audio Service (*) :  : capture 1
+00-20: Listen 2 Audio Service (*) :  : capture 1
+00-21: Listen 3 Audio Service (*) :  : capture 1
+00-22: Listen 4 Audio Service (*) :  : capture 1
+00-23: Listen 5 Audio Service (*) :  : capture 1
+00-24: (MultiMedia7) :  : playback 1
+00-25: QUAT_MI2S Hostless (*) :  : playback 1
+00-26: QCHAT (*) :  : playback 1 : capture 1
+00-27: VoiceMMode1 (*) :  : playback 1 : capture 1
+00-28: VoiceMMode2 (*) :  : playback 1 : capture 1
+00-29: (AUX PCM Playback) :  : playback 1 : capture 1
+00-30: (AUX PCM Capture) :  : playback 1 : capture 1
+00-31: (Internal BT-SCO Playback) :  : playback 1
+00-32: (Internal BT-SCO Capture) :  : capture 1
+00-33: (Internal FM Playback) :  : playback 1
+00-34: (Internal FM Capture) :  : capture 1
+00-35: (AFE Playback) :  : playback 1
+00-36: (AFE Capture) :  : capture 1
+00-37: (Voice Uplink Capture) :  : capture 1
+00-38: (Voice Downlink Capture) :  : capture 1
+00-39: (Voice Farend Playback) :  : playback 1
+00-40: (Voice2 Farend Playback) :  : playback 1
+00-41: (Quaternary MI2S Playback) :  : capture 1
+00-42: (Quaternary MI2S Capture) :  : capture 1
+00-43: (Primary MI2S Playback) :  : playback 1
+00-44: (Secondary MI2S Playback) :  : playback 1
+00-45: (Tertiary MI2S Capture) :  : capture 1
+00-46: (Internal BT-A2DP Playback) :  : playback 1
+### /system/lib/modules
+/system/lib/modules/ansi_cprng.ko
+/system/lib/modules/core_ctl.ko
+/system/lib/modules/dma_test.ko
+/system/lib/modules/evbug.ko
+/system/lib/modules/gpio_axis.ko
+/system/lib/modules/gpio_event.ko
+/system/lib/modules/gpio_input.ko
+/system/lib/modules/gpio_matrix.ko
+/system/lib/modules/gpio_output.ko
+/system/lib/modules/ice40-hcd.ko
+/system/lib/modules/mcDrvModule.ko
+/system/lib/modules/mcKernelApi.ko
+/system/lib/modules/mmc_block_test.ko
+/system/lib/modules/mmc_test.ko
+/system/lib/modules/mtd_nandbiterrs.ko
+/system/lib/modules/mtd_nandecctest.ko
+/system/lib/modules/mtd_oobtest.ko
+/system/lib/modules/mtd_pagetest.ko
+/system/lib/modules/mtd_readtest.ko
+/system/lib/modules/mtd_speedtest.ko
+/system/lib/modules/mtd_stresstest.ko
+/system/lib/modules/mtd_subpagetest.ko
+/system/lib/modules/mtd_torturetest.ko
+/system/lib/modules/oprofile.ko
+/system/lib/modules/pronto/pronto_wlan.ko
+/system/lib/modules/spidev.ko
+/system/lib/modules/test-iosched.ko
+/system/lib/modules/wlan.ko
+### /init*.rc and /fstab.*
+/init: Permission denied
+-rwxr-x--- root     root          974 1970-01-01 02:00 init.b2g.rc
+-rwxr-x--- root     root          829 1970-01-01 02:00 init.bluetooth.rc
+-rwxr-x--- root     root         3428 1970-01-01 02:00 init.class_main.sh
+-rwxr-x--- root     root         1694 1970-01-01 02:00 init.emmc.false.rc
+-rwxr-x--- root     root         2803 1970-01-01 02:00 init.emmc.true.rc
+-rwxr-x--- root     root         1104 1970-01-01 02:00 init.environ.rc
+-rwxr-x--- root     root         1819 1970-01-01 02:00 init.logmanager.rc
+-rwxr-x--- root     root         1730 1970-01-01 02:00 init.mdm.sh
+-rwxr-x--- root     root         2078 1970-01-01 02:00 init.qcom.bms.sh
+-rwxr-x--- root     root         7054 1970-01-01 02:00 init.qcom.class_core.sh
+-rwxr-x--- root     root        10924 1970-01-01 02:00 init.qcom.early_boot.sh
+-rwxr-x--- root     root        14421 1970-01-01 02:00 init.qcom.factory.rc
+-rwxr-x--- root     root        32154 1970-01-01 02:00 init.qcom.rc
+-rwxr-x--- root     root         9287 1970-01-01 02:00 init.qcom.sh
+-rwxr-x--- root     root         2962 1970-01-01 02:00 init.qcom.syspart_fixup.sh
+-rwxr-x--- root     root         3139 1970-01-01 02:00 init.qcom.ubi_mount_helper.sh
+-rwxr-x--- root     root        63384 1970-01-01 02:00 init.qcom.usb.rc
+-rwxr-x--- root     root         9538 1970-01-01 02:00 init.qcom.usb.sh
+-rwxr-x--- root     root        26145 1970-01-01 02:00 init.rc
+-rwxr-x--- root     root          126 1970-01-01 02:00 init.ril.rc
+-rwxr-x--- root     root         8281 1970-01-01 02:00 init.target.rc
+-rwxr-x--- root     root         1921 1970-01-01 02:00 init.trace.rc
+-rwxr-x--- root     root         9283 1970-01-01 02:00 init.usb.configfs.rc
+-rwxr-x--- root     root         5339 1970-01-01 02:00 init.usb.rc
+-rwxr-x--- root     root          342 1970-01-01 02:00 init.zygote32.rc
+-rw-r----- root     root         1001 1970-01-01 02:00 fstab.qcom

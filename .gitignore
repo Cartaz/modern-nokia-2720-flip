@@ -1,0 +1,22 @@
+# Local raw/binary dumps (EDL images, firmware blobs, unsanitized logs)
+dumps/
+*.img
+*.bin
+*.mbn
+*.elf
+*.fw
+*.mdt
+*.b[0-9][0-9]
+*.gz
+*.xz
+*.zst
+*.tar
+*.zip
+
+# Build outputs & toolchains
+build/
+out/
+work/
+toolchains/
+.env
+.DS_Store
